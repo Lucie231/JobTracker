@@ -1,9 +1,9 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "exported": {
   "entry.csv": 15,
-  "internships.csv": 34,
+  "internships.csv": 35,
   "working_students.csv": 11
  },
- "jobs_on_site": 996
+ "jobs_on_site": 995
 }
